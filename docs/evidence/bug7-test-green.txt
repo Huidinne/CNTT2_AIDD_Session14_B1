@@ -1,0 +1,20 @@
+
+> test
+> node --test "test/*.test.js"
+
+✔ wash 4.9 kg is saved as 73500 (211.2127ms)
+✔ wash 5 kg is saved as 67500 (10.437ms)
+✔ wash 5.1 kg is saved as 68850 (8.544ms)
+✔ wash_dry 3 kg is saved as 60000 (8.2505ms)
+✔ wash_dry 5 kg is saved as 90000 (8.5853ms)
+✔ wash_dry 7 kg is saved as 126000 (8.9581ms)
+✔ wash_iron 5 kg is saved as 135000 (8.5397ms)
+✔ wash_iron 10 kg is saved as 270000 (8.0261ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 401.153

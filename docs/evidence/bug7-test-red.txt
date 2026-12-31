@@ -1,0 +1,76 @@
+
+> test
+> node --test "test/*.test.js"
+
+✔ wash 4.9 kg is saved as 73500 (230.7795ms)
+✖ wash 5 kg is saved as 67500 (14.0831ms)
+✔ wash 5.1 kg is saved as 68850 (10.6458ms)
+✔ wash_dry 3 kg is saved as 60000 (8.6322ms)
+✖ wash_dry 5 kg is saved as 90000 (8.7782ms)
+✔ wash_dry 7 kg is saved as 126000 (9.2901ms)
+✖ wash_iron 5 kg is saved as 135000 (9.4466ms)
+✔ wash_iron 10 kg is saved as 270000 (8.9242ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 5
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 412.9566
+
+✖ failing tests:
+
+test at test\discount-threshold.test.js:30:3
+✖ wash 5 kg is saved as 67500 (14.0831ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  75000 !== 67500
+  
+      at TestContext.<anonymous> (test/discount-threshold.test.js:33:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1454:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1019:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 75000,
+    expected: 67500,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test\discount-threshold.test.js:30:3
+✖ wash_dry 5 kg is saved as 90000 (8.7782ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  100000 !== 90000
+  
+      at TestContext.<anonymous> (test/discount-threshold.test.js:33:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1454:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1019:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 100000,
+    expected: 90000,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test\discount-threshold.test.js:30:3
+✖ wash_iron 5 kg is saved as 135000 (9.4466ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  150000 !== 135000
+  
+      at TestContext.<anonymous> (test/discount-threshold.test.js:33:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1454:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1019:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 150000,
+    expected: 135000,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
