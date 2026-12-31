@@ -1,0 +1,253 @@
+
+> test
+> node --test "test/*.test.js"
+
+✔ wash 4.9 kg is saved as 73500 (248.1558ms)
+✔ wash 5 kg is saved as 67500 (11.4104ms)
+✔ wash 5.1 kg is saved as 68850 (11.4114ms)
+✔ wash_dry 3 kg is saved as 60000 (11.3058ms)
+✔ wash_dry 5 kg is saved as 90000 (11.8266ms)
+✔ wash_dry 7 kg is saved as 126000 (9.2899ms)
+✔ wash_iron 5 kg is saved as 135000 (9.6123ms)
+✔ wash_iron 10 kg is saved as 270000 (9.3269ms)
+▶ creating orders
+  ✖ express wash_dry 3 kg costs 78000, due today (97.3842ms)
+  ✖ express wash_dry 4.9 kg costs 127400, due today (18.5955ms)
+  ✖ express wash_dry 5 kg costs 117000, due today (11.6523ms)
+  ✖ express wash 5 kg costs 87750, due today (10.2169ms)
+  ✖ express wash_iron 2 kg costs 78000, due today (9.2999ms)
+  ✖ express missing is a normal order, due in 2 days (9.7975ms)
+  ✖ express false is a normal order, due in 2 days (9.5256ms)
+  ✖ express null is a normal order, due in 2 days (9.4388ms)
+  ✖ a non-boolean express value is rejected, nothing is saved (13.878ms)
+  ✖ express is kept in the list and after a status change (14.9741ms)
+✖ creating orders (364.8831ms)
+▶ opening a database made by the previous version
+  ✖ old orders keep every value, are not express, and restarting is safe (123.0812ms)
+✖ opening a database made by the previous version (123.427ms)
+ℹ tests 19
+ℹ suites 2
+ℹ pass 8
+ℹ fail 11
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 602.0327
+
+✖ failing tests:
+
+test at test\express-orders.test.js:37:5
+✖ express wash_dry 3 kg costs 78000, due today (97.3842ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  60000 !== 78000
+  
+      at TestContext.<anonymous> (test/express-orders.test.js:40:14)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1454:7)
+      at async Promise.all (index 0)
+      at async Suite.run (node:internal/test_runner/test:1950:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 60000,
+    expected: 78000,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test\express-orders.test.js:37:5
+✖ express wash_dry 4.9 kg costs 127400, due today (18.5955ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  98000 !== 127400
+  
+      at TestContext.<anonymous> (test/express-orders.test.js:40:14)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1454:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:1019:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 98000,
+    expected: 127400,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test\express-orders.test.js:37:5
+✖ express wash_dry 5 kg costs 117000, due today (11.6523ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  90000 !== 117000
+  
+      at TestContext.<anonymous> (test/express-orders.test.js:40:14)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1454:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:1019:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 90000,
+    expected: 117000,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test\express-orders.test.js:37:5
+✖ express wash 5 kg costs 87750, due today (10.2169ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  67500 !== 87750
+  
+      at TestContext.<anonymous> (test/express-orders.test.js:40:14)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1454:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:1019:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 67500,
+    expected: 87750,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test\express-orders.test.js:37:5
+✖ express wash_iron 2 kg costs 78000, due today (9.2999ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  60000 !== 78000
+  
+      at TestContext.<anonymous> (test/express-orders.test.js:40:14)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1454:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:1019:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 60000,
+    expected: 78000,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test\express-orders.test.js:48:5
+✖ express missing is a normal order, due in 2 days (9.7975ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - false
+  
+      at TestContext.<anonymous> (test/express-orders.test.js:52:14)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1454:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:1019:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test\express-orders.test.js:48:5
+✖ express false is a normal order, due in 2 days (9.5256ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - false
+  
+      at TestContext.<anonymous> (test/express-orders.test.js:52:14)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1454:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:1019:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test\express-orders.test.js:48:5
+✖ express null is a normal order, due in 2 days (9.4388ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - false
+  
+      at TestContext.<anonymous> (test/express-orders.test.js:52:14)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1454:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:1019:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: false,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test\express-orders.test.js:57:3
+✖ a non-boolean express value is rejected, nothing is saved (13.878ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  201 !== 400
+  
+      at TestContext.<anonymous> (test/express-orders.test.js:60:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1454:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:1019:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 201,
+    expected: 400,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test\express-orders.test.js:64:3
+✖ express is kept in the list and after a status change (14.9741ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + undefined
+  - true
+  
+      at TestContext.<anonymous> (test/express-orders.test.js:67:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1454:7)
+      at async Suite.processPendingSubtests (node:internal/test_runner/test:1019:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at test\express-orders.test.js:79:3
+✖ old orders keep every value, are not express, and restarting is safe (123.0812ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+  +   undefined,
+  +   undefined
+  -   false,
+  -   false
+    ]
+  
+      at TestContext.<anonymous> (test/express-orders.test.js:97:16)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1454:7)
+      at async Promise.all (index 0)
+      at async Suite.run (node:internal/test_runner/test:1950:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1019:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ undefined, undefined ],
+    expected: [ false, false ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

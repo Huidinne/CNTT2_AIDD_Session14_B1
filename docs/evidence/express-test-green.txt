@@ -1,0 +1,35 @@
+
+> test
+> node --test "test/*.test.js"
+
+✔ wash 4.9 kg is saved as 73500 (258.5527ms)
+✔ wash 5 kg is saved as 67500 (12.215ms)
+✔ wash 5.1 kg is saved as 68850 (9.3398ms)
+✔ wash_dry 3 kg is saved as 60000 (9.5933ms)
+✔ wash_dry 5 kg is saved as 90000 (9.4584ms)
+✔ wash_dry 7 kg is saved as 126000 (10.1233ms)
+✔ wash_iron 5 kg is saved as 135000 (10.4634ms)
+✔ wash_iron 10 kg is saved as 270000 (10.9004ms)
+▶ creating orders
+  ✔ express wash_dry 3 kg costs 78000, due today (102.6319ms)
+  ✔ express wash_dry 4.9 kg costs 127400, due today (12.9599ms)
+  ✔ express wash_dry 5 kg costs 117000, due today (9.4351ms)
+  ✔ express wash 5 kg costs 87750, due today (10.9223ms)
+  ✔ express wash_iron 2 kg costs 78000, due today (9.8504ms)
+  ✔ express missing is a normal order, due in 2 days (10.5395ms)
+  ✔ express false is a normal order, due in 2 days (10.1768ms)
+  ✔ express null is a normal order, due in 2 days (9.3094ms)
+  ✔ a non-boolean express value is rejected, nothing is saved (9.3688ms)
+  ✔ express is kept in the list and after a status change (19.1481ms)
+✔ creating orders (378.5617ms)
+▶ opening a database made by the previous version
+  ✔ old orders keep every value, are not express, and restarting is safe (276.0238ms)
+✔ opening a database made by the previous version (276.3577ms)
+ℹ tests 19
+ℹ suites 2
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 803.2326

@@ -6,4 +6,6 @@ input, select, button { padding: 8px; font-size: 15px; }
 .card { background: #fff; border: 1px solid #d8dee4; border-radius: 8px; padding: 12px; margin-bottom: 8px; }
 .card button { margin: 8px 8px 0 0; }
 .msg { color: #b3121b; }
+.express-option { display: flex; align-items: center; gap: 4px; }
+.express-badge { background: #b3121b; color: #fff; border-radius: 4px; padding: 2px 6px; font-size: 13px; font-weight: 700; }
 .report { font-weight: 600; }
